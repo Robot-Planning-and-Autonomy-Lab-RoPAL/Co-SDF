@@ -144,7 +144,7 @@ python shelf_planner.py --world bookshelf --solver ipopt --n_waypoints 30 --safe
 
 ## Visualization
 
-| RRT Path | Optimized Path (NDF) |
+| RRT Path | Optimized Path |
 | :---: | :---: |
 | ![RRT Path](rrt.gif) | ![Optimized Path](ndf.gif) |
 | ![RRT Path](rrt_far.gif) | ![Optimized Path](ndf_far.gif) |
