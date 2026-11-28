@@ -153,10 +153,12 @@ python shelf_planner.py --world bookshelf --solver ipopt --n_waypoints 30 --safe
 ## Citation
 
 ```bibtex
-@inproceedings{zheng2026cosdf,
-    title={Co-SDF: Learning Signed-Distance-Correlated Neural Fields in Configuration Space Without Distance Supervision},
-    author={Zheng, Qisong and Li, Sihui},
-    booktitle={IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
-    year={2026}
+@inproceedings{zheng2026co,
+  title={Co-SDF: Learning Signed-Distance-Correlated Neural Fields in Configuration Space Without Distance Supervision},
+  author={Zheng, Qisong and Li, Sihui},
+  booktitle={2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
+  pages={6659--6666},
+  year={2026},
+  organization={IEEE}
 }
 ```
